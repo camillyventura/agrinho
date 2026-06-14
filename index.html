@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="agrinho, meio ambiente, agricultura consciente, sustentabilidade">
+    <title>EcoFuturo - Agricultura Consciente e Preservação</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <span class="tag-agrinho" style="display: none;">agrinho</span>
+
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <span class="icon-logo"></span> EcoFuturo
+            </div>
+            <nav class="nav">
+                <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+                <ul class="nav-list" id="navList">
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#dicas">Dicas Ambientais</a></li>
+                    <li><a href="#agricultura">Agricultura Consciente</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="container hero-content">
+                <h1>Cultivando um Amanhã Sustentável</h1>
+                <p>A união entre a preservação ambiental e a produção agrícola consciente é o caminho para garantir a segurança alimentar e o equilíbrio do nosso planeta.</p>
+                <a href="#dicas" class="btn-primary">Conhecer Dicas</a>
+            </div>
+        </section>
+
+        <section id="dicas" class="section">
+            <div class="container">
+                <h2 class="section-title">Prevenção e Cuidado Ambiental</h2>
+                <div class="grid">
+                    <div class="card">
+                        <div class="card-icon icon-water"></div>
+                        <h3>Gestão da Água</h3>
+                        <p>Evite o desperdício captando água da chuva para atividades de limpeza e utilize sistemas de irrigação eficientes como o gotejamento.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon icon-waste"></div>
+                        <h3>Resíduos Sólidos</h3>
+                        <p>Pratique a coleta seletiva e destine corretamente as embalagens de defensivos agrícolas através da logística reversa.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon icon-energy"></div>
+                        <h3>Energia Renovável</h3>
+                        <p>Incentive o uso de fontes limpas, como a energia solar fotovoltaica, para reduzir a pegada de carbono nas propriedades rurais.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="agricultura" class="section bg-light">
+            <div class="container">
+                <h2 class="section-title">Práticas de Agricultura Consciente</h2>
+                <div class="grid">
+                    <div class="card card-white">
+                        <div class="card-icon icon-plant"></div>
+                        <h3>Rotação de Culturas</h3>
+                        <p>Alternar espécies vegetais em uma mesma área melhora as características físicas e biológicas do solo, quebrando o ciclo de pragas.</p>
+                    </div>
+                    <div class="card card-white">
+                        <div class="card-icon icon-soil"></div>
+                        <h3>Plantio Direto</h3>
+                        <p>Cultivar sobre a palhada do cultivo anterior protege o solo contra a erosão, mantém a umidade e aumenta a matéria orgânica.</p>
+                    </div>
+                    <div class="card card-white">
+                        <div class="card-icon icon-bug"></div>
+                        <h3>Manejo Integrado (MIP)</h3>
+                        <p>Priorizar o controle biológico e monitorar as pragas antes de decidir pela aplicação de defensivos químicos, reduzindo impactos ambientais.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="section">
+            <div class="container contact-container">
+                <h2 class="section-title">Faça Parte da Mudança</h2>
+                <p class="section-subtitle">Inscreva-se para receber informativos e materiais pedagógicos sobre sustentabilidade no campo.</p>
+                
+                <form id="contactForm" class="form">
+                    <div class="form-group">
+                        <label for="name">Nome Completo</label>
+                        <input type="text" id="name" required placeholder="Digite seu nome">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" required placeholder="seu.email@exemplo.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="category">Interesse Principal</label>
+                        <select id="category" required>
+                            <option value="">Selecione uma opção</option>
+                            <option value="estudante">Estudante / Professor</option>
+                            <option value="produtor">Produtor Rural</option>
+                            <option value="entusiasta">Cidadão Consciente</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-submit">Enviar Inscrição</button>
+                </form>
+                <div id="formFeedback" class="form-feedback hidden"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 EcoFuturo. Projeto desenvolvido para o Programa Agrinho.</p>
+            <p>Foco em Sustentabilidade, Educação e Tecnologia.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
